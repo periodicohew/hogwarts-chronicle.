@@ -1,5 +1,5 @@
 # hogwarts-chronicle.
-<!DOCTYPE html>
+<!DOCTYPE htm>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
